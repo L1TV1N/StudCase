@@ -1,0 +1,1 @@
+import React from 'react';export default function Home(){return (<div className='card'><h2>Welcome to StudCase</h2><p className='small'>Use the dashboard to submit and track requests. Admins can manage requests and export data.</p></div>)}

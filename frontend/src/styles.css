@@ -1,0 +1,22 @@
+:root{--bg:#f4f7fb;--card:#ffffff;--primary:#0b67ff;--muted:#6b7280;--accent:#00c2a8}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;background:var(--bg);color:#0f172a}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:12px 24px;background:#fff;border-bottom:1px solid #e6eef9;position:sticky;top:0;z-index:50}
+.nav a{margin-right:12px;text-decoration:none;color:var(--primary);font-weight:600}
+.container{max-width:1100px;margin:24px auto;padding:0 16px}
+.card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 8px 24px rgba(11,103,255,0.06);margin-bottom:16px;transition:transform .18s ease,box-shadow .18s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 36px rgba(11,103,255,0.08)}
+.input,textarea,select{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eef9;box-sizing:border-box}
+.btn{background:var(--primary);color:#fff;border:none;padding:10px 12px;border-radius:10px;cursor:pointer;box-shadow:0 6px 18px rgba(11,103,255,0.08)}
+.btn-ghost{background:transparent;border:1px solid #e6eef9;padding:8px 10px;border-radius:10px;cursor:pointer}
+.small{font-size:13px;color:var(--muted)}
+.auth-card{max-width:520px;margin:40px auto;padding:24px}
+.toast{background:var(--primary);color:#fff;padding:8px 12px;border-radius:8px;margin-bottom:8px;box-shadow:0 8px 20px rgba(11,103,255,0.08)}
+.req-card{border:1px solid #eef3ff;padding:12px;border-radius:10px;margin-bottom:10px}
+.req-top{display:flex;gap:8px;align-items:center}
+.muted{color:var(--muted)}
+.status{margin-left:auto;padding:6px 8px;border-radius:8px;font-weight:600}
+.status.pending{background:#fff5e6;color:#b85f00;border:1px solid #ffecd1}
+.status.approved{background:#ecfff6;color:#0f8b5f;border:1px solid #d8ffea}
+.status.rejected{background:#fff0f3;color:#a12b3a;border:1px solid #ffd9e6}
+.error{color:#a12b3a;margin-top:8px}
+.admin-comment{margin-top:8px;padding:8px;border-left:3px solid #e6eef9;background:#fbfbff;border-radius:6px}
